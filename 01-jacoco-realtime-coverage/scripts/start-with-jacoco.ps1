@@ -1,0 +1,1 @@
+java -javaagent:C:\github\Fine-Grained-Testing\Tools\jacoco-0.8.16\lib\jacocoagent.jar=includes=org.springframework.samples.petclinic.*,output=tcpserver,port=6300,address=127.0.0.1 -jar target\spring-petclinic-4.0.0-SNAPSHOT.jar
