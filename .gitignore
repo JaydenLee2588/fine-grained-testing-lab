@@ -1,0 +1,22 @@
+# 忽略本地下载的第三方工具（如 jacoco-0.8.16）
+Tools/
+*.jar
+*.zip
+
+# 忽略被测开源项目源码（在 README 中注明克隆地址即可）
+spring-petclinic/
+spring-petclinic-rest/
+spring-petclinic-microservices/
+
+# 忽略运行生成的覆盖率临时文件与报告
+*.exec
+jacoco-report/
+coverage/
+target/
+
+# 忽略 IDE 与系统文件
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
