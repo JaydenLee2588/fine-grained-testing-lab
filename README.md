@@ -27,3 +27,8 @@
 * **解决痛点**：打破黑盒测试盲区，在不重启测试环境服务的前提下，实时观测手工测试触达的代码行与分支。
 * **实战效果**：对 `spring-petclinic` 挂载 JaCoCo Agent，手工操作查询流程后实时 Dump 报告。通过报告直观定位到 `OwnerController` 指令覆盖率 58%、分支覆盖率 35%，并精准识别出 `processFindForm` 中的未覆盖异常分支及未触达的表单提交逻辑。
 * **详细记录**：见 [01-jacoco-realtime-coverage/README.md](./01-jacoco-realtime-coverage/README.md)
+
+
+
+## 致谢
+本实战项目是由Gemini辅助指导我完成，感谢Gemini。
